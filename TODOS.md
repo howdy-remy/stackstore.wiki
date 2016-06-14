@@ -16,28 +16,30 @@ AUTHENTICATED USERS
 Account management  
 	--View past order list  
 	?? View order detail
-			--Current order status  
-			Items with quantity and subtotal  
-			Link to the original product detail page  
-			--Date/time order was created  
+		??Current order status  
+		??Items with quantity and subtotal  
+		??Link to the original product detail page  
+		??Date/time order was created  
 Product reviews  
 	?? Leave a review (with text and a 5-star rating) for a product --> need to limit to logged in users  
 
 ADMIN USERS  
 Product management  
-	Create and edit products with name, description, price and one or more photos  
-	Create categories for items, each item can have multiple categories  
-	Manage the availability of a product. If a product is no longer available, users will not see it while browsing, but they can view the product detail page if they've ordered it previously or have a direct link. On that product detail page, it should say "Currently Unavailable"  
-	Add/remove categories from items  
+	--Create and edit products with name, description, price and one or more photos  
+	??Create categories for items, each item can have multiple categories  
+	--Manage the availability of a product. If a product is no longer available, users will not see it while browsing, but they can view the product detail page if they've ordered it previously or have a direct link. On that product detail page, it should say "Currently Unavailable"  
+	??Add/remove categories from items  
+
 Order management  
-	View a list of all orders  
-	Filter orders by status (Created, Processing, Cancelled, Completed)  
-	Change the status of the order (Created -> Processing, Processing -> Cancelled || Completed)  
-	View details of a specific order  
+	--View a list of all orders  
+	--Filter orders by status (Created, Processing, Cancelled, Completed)  
+	--Change the status of the order (Created -> Processing, Processing -> Cancelled || Completed)  
+	--View details of a specific order  
+
 User management  
-	Promote other user accounts to have admin status  
-	Delete a user  
-	Trigger password reset for a user (next time they successfully log in—with their old password—they are prompted for a new one)  
+	--Promote other user accounts to have admin status  
+	--Delete a user  
+	??Trigger password reset for users (if user can log in—with old password, they are prompted for a new pw)  
 
 
 DATA VALIDATIONS  
