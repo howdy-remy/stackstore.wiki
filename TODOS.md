@@ -8,8 +8,8 @@ UNAUTHENTICATED
 Checkout  
 	--Purchase items from cart  
 	--Specify shipping address and email address  
-	?? Receive confirmation email  
-	?? Receive notification emails upon order shipping, then order delivery  
+	-- Receive confirmation email  
+	-- Receive notification emails upon order shipping, then order delivery  
 
 AUTHENTICATED USERS  
 --Logout  
